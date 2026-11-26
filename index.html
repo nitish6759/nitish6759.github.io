@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nitish Kumar | Developer Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1120;
+    color: #e5e7eb;
+    line-height: 1.7;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 9%;
+    background: #111827;
+    position: sticky;
+    top: 0;
+}
+
+nav h2 { color: #60a5fa; }
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover { color: #60a5fa; }
+
+section {
+    padding: 75px 10%;
+    scroll-margin-top: 65px;
+}
+
+.hero {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 7vw, 60px);
+    color: white;
+}
+
+.hero h1 span { color: #60a5fa; }
+
+.hero p {
+    max-width: 650px;
+    margin: 15px 0;
+    color: #9ca3af;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-top: 15px;
+}
+
+h2.title {
+    font-size: 30px;
+    color: #60a5fa;
+    margin-bottom: 25px;
+}
+
+.card {
+    background: #172033;
+    padding: 22px;
+    border-radius: 10px;
+    margin: 15px 0;
+    border: 1px solid #26354c;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skills span {
+    background: #1e3a5f;
+    padding: 8px 16px;
+    border-radius: 6px;
+}
+
+a { color: #60a5fa; }
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #111827;
+    color: #9ca3af;
+}
+
+@media(max-width:600px) {
+    nav {
+        padding: 15px 5%;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    nav a { margin-left: 8px; font-size: 13px; }
+    section { padding: 55px 7%; }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>Nitish.</h2>
+    <div>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <p>Hello, I'm</p>
+    <h1>Nitish <span>Kumar</span></h1>
+    <h3>Computer Science Student | Developer</h3>
+    <p>
+        I'm a Computer Science student at NIT Silchar,
+        passionate about problem solving, competitive
+        programming and software development.
+        I enjoy learning new technologies and building
+        useful projects.
+    </p>
+    <div>
+        <a class="btn" href="#projects">Explore My Work</a>
+        <a class="btn" href="#contact">Contact Me</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2 class="title">About Me</h2>
+    <div class="card">
+        <p>
+            I am pursuing B.Tech in Computer Science
+            and Engineering at National Institute of
+            Technology, Silchar.
+        </p>
+        <p>
+            I am interested in Data Structures and
+            Algorithms, Competitive Programming,
+            Artificial Intelligence and Software
+            Development.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="title">Technical Skills</h2>
+    <div class="skills">
+        <span>C++</span>
+        <span>Python</span>
+        <span>C</span>
+        <span>DSA</span>
+        <span>NumPy</span>
+        <span>Pandas</span>
+        <span>Git</span>
+        <span>GitHub</span>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="title">Projects</h2>
+
+    <div class="card">
+        <h3>Project 1</h3>
+        <p>Add your project description here.</p>
+        <a href="https://github.com/nitish6759">
+            View on GitHub →
+        </a>
+    </div>
+
+    <div class="card">
+        <h3>Project 2</h3>
+        <p>Add another project description here.</p>
+        <a href="https://github.com/nitish6759">
+            View on GitHub →
+        </a>
+    </div>
+</section>
+
+<section id="achievements">
+    <h2 class="title">Achievements</h2>
+    <div class="card">
+        <p>JEE Main 2025 – 99.046 percentile</p>
+        <p>JEE Advanced 2025 – AIR 19,160</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="title">Contact Me</h2>
+    <div class="card">
+        <p>Email: nitishbandohari123@gmail.com</p>
+        <p>
+            GitHub:
+            <a href="https://github.com/nitish6759">
+                github.com/nitish6759
+            </a>
+        </p>
+        <p>
+            LinkedIn:
+            <a href="https://www.linkedin.com/in/nitish-kumar-289100382">
+                My LinkedIn
+            </a>
+        </p>
+    </div>
+</section>
+
+<footer>
+    © 2026 Nitish Kumar. Built with HTML & CSS.
+</footer>
+
+</body>
+</html>
